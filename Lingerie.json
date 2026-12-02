@@ -1,40 +1,5 @@
 [
     {
-        "naam": "2-pack V-vormige string",
-        "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0103_flatlayd.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0016.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0017.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0014.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0023.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0102_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0104_flatlayb.jpg?width=640"
-        ],
-        "prijs": 2.59,
-        "kleur": "Navy/Black",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-011804-0273",
-                "naam": "Veelkleurig",
-                "hex": "#23253e",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0103_flatlayd.jpg?ref=FAEEF0C67A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-navyblack-1100-011804-0273"
-            },
-            {
-                "id": "1-1100-011804-0502",
-                "naam": "Donkergroen",
-                "hex": "#17302f",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-011804-0502_0061.jpg?ref=1AC7249E39",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-deep-green-1100-011804-0502"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0103_flatlayd.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0104_flatlayb.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-navyblack-1100-011804-0273",
-        "id": "1-1100-011804-0273-931",
-        "kleurHex": null
-    },
-    {
         "naam": "2-pack V-shaped string",
         "imageUrls": [
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0004_0019_flatlayf.jpg?width=640",
@@ -70,13 +35,6 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
             },
             {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
                 "id": "1-1100-012507-0041",
                 "naam": "Veelkleurig",
                 "hex": "#fafaf9",
@@ -89,6 +47,13 @@
                 "hex": "#dc3152",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
             },
             {
                 "id": "1-1100-012507-0483",
@@ -147,13 +112,6 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-1100-012507-0004"
             },
             {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
                 "id": "1-1100-012507-0041",
                 "naam": "Veelkleurig",
                 "hex": "#fafaf9",
@@ -166,6 +124,13 @@
                 "hex": "#dc3152",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
             },
             {
                 "id": "1-1100-012507-0483",
@@ -231,18 +196,18 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
             },
             {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
                 "id": "1-1100-012507-5327",
                 "naam": "Rood",
                 "hex": "#dc3152",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
             },
             {
                 "id": "1-1100-012507-0483",
@@ -275,7 +240,7 @@
             "https://www.na-kd.com/globalassets/eyelash_lace_thong_1100-012560-0230_0011_flatlayb.jpg?width=640",
             "https://www.na-kd.com/globalassets/eyelash_lace_thong_1100-012560-0230_0010__flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Wine Red",
         "kleurFamilies": [
             {
@@ -302,7 +267,7 @@
             "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-0017_0016_flatlayb.jpg?width=640",
             "https://www.na-kd.com/globalassets/bow_detailed_tanga_detail_1100-010625-0017_0015_flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Brown",
         "kleurFamilies": [
             {
@@ -320,18 +285,18 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-black-1100-010625-0002"
             },
             {
-                "id": "1-1100-010625-0976",
-                "naam": "Lichtgeel",
-                "hex": "#f2db9f",
-                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
-                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
-            },
-            {
                 "id": "1-1100-010625-4411",
                 "naam": "Paars",
                 "hex": "#ffffff",
                 "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-4411_0086.jpg?ref=93C679D6F7",
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-dusty-lilac-1100-010625-4411"
+            },
+            {
+                "id": "1-1100-010625-0976",
+                "naam": "Lichtgeel",
+                "hex": "#f2db9f",
+                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
+                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
             },
             {
                 "id": "1-1100-010625-0047",
@@ -358,7 +323,7 @@
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0016_flatlayf_1.jpg?width=640",
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0017_detail_flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Dark Blue",
         "kleurFamilies": [
             {
@@ -383,13 +348,6 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
             },
             {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
                 "id": "1-1100-012507-0041",
                 "naam": "Veelkleurig",
                 "hex": "#fafaf9",
@@ -402,6 +360,13 @@
                 "hex": "#dc3152",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
             },
             {
                 "id": "1-1100-012507-0483",
@@ -425,37 +390,79 @@
         "kleurHex": null
     },
     {
-        "naam": "2-pack tanga string",
+        "naam": "2-pack V-shaped string",
         "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0081.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0079.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0065_flatlayd.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0064_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0066_flatlayb.jpg?width=640"
+            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0029.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0028.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0026_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0026-2_flatlayd.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0025_flatlayf2.jpg?width=640"
         ],
-        "prijs": 3.17,
-        "kleur": "Dark Brown",
+        "prijs": 4.53,
+        "kleur": "Red Combo",
         "kleurFamilies": [
             {
-                "id": "1-1100-010622-0765",
-                "naam": "Bruin",
-                "hex": "#322422",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg?ref=F60898623A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-string-dark-brown-1100-010622-0765"
+                "id": "1-1100-012507-5327",
+                "naam": "Rood",
+                "hex": "#dc3152",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
             },
             {
-                "id": "1-1100-010622-0483",
+                "id": "1-1100-012507-0038",
+                "naam": "Marineblauw",
+                "hex": "#2f3144",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0113.jpg?ref=B333B0E191",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-dark-blue-1100-012507-0038"
+            },
+            {
+                "id": "1-1100-012507-0004",
                 "naam": "Veelkleurig",
-                "hex": "#bd172b",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0483_0042_flatlayf.jpg?ref=79DF60513F",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-blackred-1100-010622-0483"
+                "hex": "#f7f3f2",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0004_0019_flatlayf.jpg?ref=B7485F8045",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-1100-012507-0004"
+            },
+            {
+                "id": "1-1100-012507-0047",
+                "naam": "Veelkleurig",
+                "hex": "#becbd7",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape-thong-1100-012507-0047_0070.jpg?ref=24D3C45768",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
+            },
+            {
+                "id": "1-1100-012507-0041",
+                "naam": "Veelkleurig",
+                "hex": "#fafaf9",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0041_0019.jpg?ref=29EA818DC7",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-blackwhite-1100-012507-0041"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
+            },
+            {
+                "id": "1-1100-012507-0483",
+                "naam": "Veelkleurig",
+                "hex": "#282527",
+                "img_url": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019.jpg?ref=1D16DC397A",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-blackred-1100-012507-0483"
+            },
+            {
+                "id": "1-1100-012507-5901",
+                "naam": "Veelkleurig",
+                "hex": "#151417",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?ref=F4A89EDC8A",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901"
             }
         ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0066_flatlayb.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-string-dark-brown-1100-010622-0765",
-        "id": "1-1100-010622-0765-931",
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0025_flatlayf2.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327",
+        "id": "1-1100-012507-5327-931",
         "kleurHex": null
     },
     {
@@ -469,7 +476,7 @@
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0010_flatlayf_1.jpg?width=640",
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_detail_flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Black",
         "kleurFamilies": [
             {
@@ -538,82 +545,6 @@
     {
         "naam": "2-pack V-shaped string",
         "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0029.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0028.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0026_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0026-2_flatlayd.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0025_flatlayf2.jpg?width=640"
-        ],
-        "prijs": 3.17,
-        "kleur": "Red Combo",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-012507-5327",
-                "naam": "Rood",
-                "hex": "#dc3152",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
-            },
-            {
-                "id": "1-1100-012507-0038",
-                "naam": "Marineblauw",
-                "hex": "#2f3144",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0113.jpg?ref=B333B0E191",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-dark-blue-1100-012507-0038"
-            },
-            {
-                "id": "1-1100-012507-0004",
-                "naam": "Veelkleurig",
-                "hex": "#f7f3f2",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0004_0019_flatlayf.jpg?ref=B7485F8045",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-1100-012507-0004"
-            },
-            {
-                "id": "1-1100-012507-0047",
-                "naam": "Veelkleurig",
-                "hex": "#becbd7",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape-thong-1100-012507-0047_0070.jpg?ref=24D3C45768",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
-            },
-            {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
-                "id": "1-1100-012507-0041",
-                "naam": "Veelkleurig",
-                "hex": "#fafaf9",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0041_0019.jpg?ref=29EA818DC7",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-blackwhite-1100-012507-0041"
-            },
-            {
-                "id": "1-1100-012507-0483",
-                "naam": "Veelkleurig",
-                "hex": "#282527",
-                "img_url": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019.jpg?ref=1D16DC397A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-blackred-1100-012507-0483"
-            },
-            {
-                "id": "1-1100-012507-5901",
-                "naam": "Veelkleurig",
-                "hex": "#151417",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?ref=F4A89EDC8A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack-v-shape-thong-1100-012507-5327_0025_flatlayf2.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327",
-        "id": "1-1100-012507-5327-931",
-        "kleurHex": null
-    },
-    {
-        "naam": "2-pack V-shaped string",
-        "imageUrls": [
             "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019.jpg?width=640",
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0483_0024.jpg?width=640",
             "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0483_0027.jpg?width=640",
@@ -622,7 +553,7 @@
             "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0018_flatlayf.jpg?width=640",
             "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019-detail_flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Black/Red",
         "kleurFamilies": [
             {
@@ -654,13 +585,6 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
             },
             {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
                 "id": "1-1100-012507-0041",
                 "naam": "Veelkleurig",
                 "hex": "#fafaf9",
@@ -673,6 +597,13 @@
                 "hex": "#dc3152",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
             },
             {
                 "id": "1-1100-012507-5901",
@@ -689,121 +620,37 @@
         "kleurHex": null
     },
     {
-        "naam": "2-pack tanga's",
+        "naam": "2-pack tanga string",
         "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_thango_thong_1100-012499-0048_0105_1.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_thango_thong_1100-012499-0048_0104_1.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0017_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019_flatlayb.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019-kopia_flatlayd.jpg?width=640"
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0081.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0079.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0065_flatlayd.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0064_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0066_flatlayb.jpg?width=640"
         ],
-        "prijs": 3.17,
-        "kleur": "Light Pink",
+        "prijs": 4.53,
+        "kleur": "Dark Brown",
         "kleurFamilies": [
             {
-                "id": "1-1100-012499-0048",
-                "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
-            },
-            {
-                "id": "1-1100-012499-0002",
-                "naam": "Zwart",
-                "hex": "#212025",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0002_0002_flatlayf.jpg?ref=75277D9C77",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-black-1100-012499-0002"
-            },
-            {
-                "id": "1-1100-012499-0004",
-                "naam": "Veelkleurig",
-                "hex": "#cd3255",
-                "img_url": "https://www.na-kd.com/globalassets/2pack_tanga_thong_1100-012499-0004_0004-2_flatlayf.jpg?ref=F210A50D4E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-veelkleurig-1100-012499-0004"
-            },
-            {
-                "id": "1-1100-012499-0001",
-                "naam": "Wit",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0002.jpg?ref=52DD4C43FE",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-white-1100-012499-0001"
-            },
-            {
-                "id": "1-1100-012499-0039",
-                "naam": "Donkerrood",
-                "hex": "#6c4149",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0039_0055.jpg?ref=FDE5363EEF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-red-1100-012499-0039"
-            },
-            {
-                "id": "1-1100-012499-0226",
+                "id": "1-1100-010622-0765",
                 "naam": "Bruin",
-                "hex": "#997773",
-                "img_url": "https://www.na-kd.com/globalassets/2-pacl_tanga_thong_1100-012499-0226_0016_1.jpg?ref=5D908E30CE",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-nougat-1100-012499-0226"
+                "hex": "#322422",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg?ref=F60898623A",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-string-dark-brown-1100-010622-0765"
             },
             {
-                "id": "1-1100-012499-0765",
-                "naam": "Donkerbruin",
-                "hex": "#4d3739",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0765_0046_studio.jpg?ref=8E66330B87",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-brown-1100-012499-0765"
-            },
-            {
-                "id": "1-1100-012499-0614",
-                "naam": "Roze",
-                "hex": "#c3767e",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0614_0025.jpg?ref=2000791D36",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
-            },
-            {
-                "id": "1-1100-012499-0531",
+                "id": "1-1100-010622-0483",
                 "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
-            },
-            {
-                "id": "1-1100-012499-0041",
-                "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
-            },
-            {
-                "id": "1-1100-012499-1130",
-                "naam": "Groen",
-                "hex": "#d1d5a2",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-1130_0010_flatlayf.jpg?ref=83E595DE4F",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-green-1100-012499-1130"
-            },
-            {
-                "id": "1-1100-012499-0230",
-                "naam": "Veelkleurig",
-                "hex": "#732f45",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0230_0015_flatlayf.jpg?ref=8050167D0C",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-wine-red-1100-012499-0230"
-            },
-            {
-                "id": "1-1100-012499-0047",
-                "naam": "Veelkleurig",
-                "hex": "#9cb2cd",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0047_0079.jpg?ref=44781DA7FC",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-blue-1100-012499-0047"
-            },
-            {
-                "id": "1-1100-012499-0404",
-                "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0404_0016.jpg?ref=F442A0CD28",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-yellow-1100-012499-0404"
+                "hex": "#bd172b",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0483_0042_flatlayf.jpg?ref=79DF60513F",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-blackred-1100-010622-0483"
             }
         ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019-kopia_flatlayd.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048",
-        "id": "1-1100-012499-0048-931",
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0076.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0765_0066_flatlayb.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-string-dark-brown-1100-010622-0765",
+        "id": "1-1100-010622-0765-931",
         "kleurHex": null
     },
     {
@@ -816,7 +663,7 @@
             "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0012_flatlayb.jpg?width=640",
             "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0011-kopia_flatlayd.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Black/White",
         "kleurFamilies": [
             {
@@ -876,18 +723,18 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0531",
-                "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
-            },
-            {
                 "id": "1-1100-012499-0048",
                 "naam": "Veelkleurig",
                 "hex": "#ffffff",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
+            },
+            {
+                "id": "1-1100-012499-0531",
+                "naam": "Veelkleurig",
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -925,6 +772,124 @@
         "kleurHex": null
     },
     {
+        "naam": "2-pack tanga's",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_thango_thong_1100-012499-0048_0105_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_thango_thong_1100-012499-0048_0104_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0017_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019_flatlayb.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019-kopia_flatlayd.jpg?width=640"
+        ],
+        "prijs": 4.53,
+        "kleur": "Light Pink",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-012499-0048",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
+            },
+            {
+                "id": "1-1100-012499-0002",
+                "naam": "Zwart",
+                "hex": "#212025",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0002_0002_flatlayf.jpg?ref=75277D9C77",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-black-1100-012499-0002"
+            },
+            {
+                "id": "1-1100-012499-0004",
+                "naam": "Veelkleurig",
+                "hex": "#cd3255",
+                "img_url": "https://www.na-kd.com/globalassets/2pack_tanga_thong_1100-012499-0004_0004-2_flatlayf.jpg?ref=F210A50D4E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-veelkleurig-1100-012499-0004"
+            },
+            {
+                "id": "1-1100-012499-0001",
+                "naam": "Wit",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0002.jpg?ref=52DD4C43FE",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-white-1100-012499-0001"
+            },
+            {
+                "id": "1-1100-012499-0039",
+                "naam": "Donkerrood",
+                "hex": "#6c4149",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0039_0055.jpg?ref=FDE5363EEF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-red-1100-012499-0039"
+            },
+            {
+                "id": "1-1100-012499-0226",
+                "naam": "Bruin",
+                "hex": "#997773",
+                "img_url": "https://www.na-kd.com/globalassets/2-pacl_tanga_thong_1100-012499-0226_0016_1.jpg?ref=5D908E30CE",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-nougat-1100-012499-0226"
+            },
+            {
+                "id": "1-1100-012499-0765",
+                "naam": "Donkerbruin",
+                "hex": "#4d3739",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0765_0046_studio.jpg?ref=8E66330B87",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-brown-1100-012499-0765"
+            },
+            {
+                "id": "1-1100-012499-0614",
+                "naam": "Roze",
+                "hex": "#c3767e",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0614_0025.jpg?ref=2000791D36",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
+            },
+            {
+                "id": "1-1100-012499-0041",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+            },
+            {
+                "id": "1-1100-012499-0531",
+                "naam": "Veelkleurig",
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+            },
+            {
+                "id": "1-1100-012499-1130",
+                "naam": "Groen",
+                "hex": "#d1d5a2",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-1130_0010_flatlayf.jpg?ref=83E595DE4F",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-green-1100-012499-1130"
+            },
+            {
+                "id": "1-1100-012499-0230",
+                "naam": "Veelkleurig",
+                "hex": "#732f45",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0230_0015_flatlayf.jpg?ref=8050167D0C",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-wine-red-1100-012499-0230"
+            },
+            {
+                "id": "1-1100-012499-0047",
+                "naam": "Veelkleurig",
+                "hex": "#9cb2cd",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0047_0079.jpg?ref=44781DA7FC",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-blue-1100-012499-0047"
+            },
+            {
+                "id": "1-1100-012499-0404",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0404_0016.jpg?ref=F442A0CD28",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-yellow-1100-012499-0404"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0048_0019-kopia_flatlayd.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048",
+        "id": "1-1100-012499-0048-931",
+        "kleurHex": null
+    },
+    {
         "naam": "2-pack tanga string",
         "imageUrls": [
             "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0483_0042_flatlayf.jpg?width=640",
@@ -935,7 +900,7 @@
             "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0483_0041_flatlayd.jpg?width=640",
             "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-010622-0483_0043_flatlayd2.jpg?width=640"
         ],
-        "prijs": 3.17,
+        "prijs": 4.53,
         "kleur": "Black/Red",
         "kleurFamilies": [
             {
@@ -969,7 +934,7 @@
             "https://www.na-kd.com/globalassets/rouched_satin_detailed_tanga_1100-013315-0001_0052_flatlayb.jpg?width=640",
             "https://www.na-kd.com/globalassets/rouched_satin_detailed_tanga_1100-013315-0001_0051-kopia_flatlayd.jpg?width=640"
         ],
-        "prijs": 4.39,
+        "prijs": 6.28,
         "kleur": "White",
         "kleurFamilies": [
             {
@@ -996,7 +961,7 @@
             "https://www.na-kd.com/globalassets/flower_lace_tanga_thong_1100-013251-0001_0008_flatlayb.jpg?width=640",
             "https://www.na-kd.com/globalassets/flower_lace_tanga_thong_1100-013251-0001_0007_flatlayd.jpg?width=640"
         ],
-        "prijs": 4.39,
+        "prijs": 6.28,
         "kleur": "White",
         "kleurFamilies": [
             {
@@ -1018,60 +983,6 @@
         "img_url_sec": "https://www.na-kd.com/globalassets/flower_lace_tanga_thong_1100-013251-0001_0007_flatlayd.jpg",
         "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-bloemenkant-wit-1100-013251-0001",
         "id": "1-1100-013251-0001-931",
-        "kleurHex": null
-    },
-    {
-        "naam": "5-pack tanga met kanten band",
-        "imageUrls": [
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0065_flatlayd.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0083.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0085.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0084.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0063_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0064_flatlayb.jpg?width=640"
-        ],
-        "prijs": 6.84,
-        "kleur": "Multi Comb",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-011981-0488",
-                "naam": "Veelkleurig",
-                "hex": "#2e2629",
-                "img_url": "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0065_flatlayd.jpg?ref=DF12EA4D99",
-                "url": "https://www.na-kd.com/nl/zoek-producten/5-pack-lace-band-thong-multi-comb-1100-011981-0488"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0065_flatlayd.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-011981-0488_0064_flatlayb.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/5-pack-lace-band-thong-multi-comb-1100-011981-0488",
-        "id": "1-1100-011981-0488-931",
-        "kleurHex": null
-    },
-    {
-        "naam": "5-pack String met kanten band",
-        "imageUrls": [
-            "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0027_flatlayf2.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-012648-0404_2245.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-012648-0404_0108.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5-pack_lace_band_thong_1100-012648-0404_2250.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0026_flatlayb.jpg?width=640",
-            "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0025-kopia_flatlayd.jpg?width=640"
-        ],
-        "prijs": 6.84,
-        "kleur": "Light Yellow",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-012648-0404",
-                "naam": "Veelkleurig",
-                "hex": "#e8dac1",
-                "img_url": "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0027_flatlayf2.jpg?ref=FD8F6C6463",
-                "url": "https://www.na-kd.com/nl/zoek-producten/5-pack-lace-band-thong-light-yellow-1100-012648-0404"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0027_flatlayf2.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/5pack_lace_band_thong_1100-012648-0404_0025-kopia_flatlayd.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/5-pack-lace-band-thong-light-yellow-1100-012648-0404",
-        "id": "1-1100-012648-0404-931",
         "kleurHex": null
     },
     {
@@ -1165,11 +1076,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0531",
+                "id": "1-1100-012499-0041",
                 "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
             },
             {
                 "id": "1-1100-012499-0048",
@@ -1179,11 +1090,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
             },
             {
-                "id": "1-1100-012499-0041",
+                "id": "1-1100-012499-0531",
                 "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -1241,13 +1152,6 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-black-1100-010625-0002"
             },
             {
-                "id": "1-1100-010625-0976",
-                "naam": "Lichtgeel",
-                "hex": "#f2db9f",
-                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
-                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
-            },
-            {
                 "id": "1-1100-010625-4411",
                 "naam": "Paars",
                 "hex": "#ffffff",
@@ -1255,11 +1159,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-dusty-lilac-1100-010625-4411"
             },
             {
-                "id": "1-1100-010625-0017",
-                "naam": "Bruin",
-                "hex": "#42302b",
-                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-0017_0028.jpg?ref=2A93ADB02C",
-                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-brown-1100-010625-0017"
+                "id": "1-1100-010625-0976",
+                "naam": "Lichtgeel",
+                "hex": "#f2db9f",
+                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
+                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
             },
             {
                 "id": "1-1100-010625-0047",
@@ -1267,6 +1171,13 @@
                 "hex": "#c9cdde",
                 "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0047_0002.jpg?ref=18C948A3FA",
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-light-blue-1100-010625-0047"
+            },
+            {
+                "id": "1-1100-010625-0017",
+                "naam": "Bruin",
+                "hex": "#42302b",
+                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-0017_0028.jpg?ref=2A93ADB02C",
+                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-brown-1100-010625-0017"
             }
         ],
         "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-0002_0022.jpg",
@@ -1330,18 +1241,18 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-black-1100-010625-0002"
             },
             {
-                "id": "1-1100-010625-0976",
-                "naam": "Lichtgeel",
-                "hex": "#f2db9f",
-                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
-                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
-            },
-            {
                 "id": "1-1100-010625-4411",
                 "naam": "Paars",
                 "hex": "#ffffff",
                 "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga_1100-010625-4411_0086.jpg?ref=93C679D6F7",
                 "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-dusty-lilac-1100-010625-4411"
+            },
+            {
+                "id": "1-1100-010625-0976",
+                "naam": "Lichtgeel",
+                "hex": "#f2db9f",
+                "img_url": "https://www.na-kd.com/globalassets/bow_detailed_tanga-1100-010625-0976_0073_1.jpg?ref=8F44A80FC1",
+                "url": "https://www.na-kd.com/nl/zoek-producten/tanga-met-strikdetail-vanilla-1100-010625-0976"
             },
             {
                 "id": "1-1100-010625-0017",
@@ -1428,18 +1339,18 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0048",
-                "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
-            },
-            {
                 "id": "1-1100-012499-0041",
                 "naam": "Veelkleurig",
                 "hex": "#ffffff",
                 "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+            },
+            {
+                "id": "1-1100-012499-0048",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -1565,82 +1476,6 @@
         "kleurHex": null
     },
     {
-        "naam": "2-pack V-shaped string",
-        "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0119.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0121.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0037_flatlayf2.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0035_flatlayb.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0036-kopia_flatlayd.jpg?width=640"
-        ],
-        "prijs": 6.47,
-        "kleur": "Khaki Green",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-012507-5901",
-                "naam": "Veelkleurig",
-                "hex": "#151417",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?ref=F4A89EDC8A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901"
-            },
-            {
-                "id": "1-1100-012507-0038",
-                "naam": "Marineblauw",
-                "hex": "#2f3144",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0113.jpg?ref=B333B0E191",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-dark-blue-1100-012507-0038"
-            },
-            {
-                "id": "1-1100-012507-0004",
-                "naam": "Veelkleurig",
-                "hex": "#f7f3f2",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0004_0019_flatlayf.jpg?ref=B7485F8045",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-1100-012507-0004"
-            },
-            {
-                "id": "1-1100-012507-0047",
-                "naam": "Veelkleurig",
-                "hex": "#becbd7",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape-thong-1100-012507-0047_0070.jpg?ref=24D3C45768",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
-            },
-            {
-                "id": "1-1100-012507-0002",
-                "naam": "Veelkleurig",
-                "hex": "#f7f6f4",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
-            },
-            {
-                "id": "1-1100-012507-0041",
-                "naam": "Veelkleurig",
-                "hex": "#fafaf9",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0041_0019.jpg?ref=29EA818DC7",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-blackwhite-1100-012507-0041"
-            },
-            {
-                "id": "1-1100-012507-5327",
-                "naam": "Rood",
-                "hex": "#dc3152",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
-            },
-            {
-                "id": "1-1100-012507-0483",
-                "naam": "Veelkleurig",
-                "hex": "#282527",
-                "img_url": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019.jpg?ref=1D16DC397A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-blackred-1100-012507-0483"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0036-kopia_flatlayd.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901",
-        "id": "1-1100-012507-5901-931",
-        "kleurHex": null
-    },
-    {
         "naam": "2-pack tanga's",
         "imageUrls": [
             "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0047_0079.jpg?width=640",
@@ -1710,11 +1545,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0531",
+                "id": "1-1100-012499-0041",
                 "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
             },
             {
                 "id": "1-1100-012499-0048",
@@ -1724,11 +1559,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
             },
             {
-                "id": "1-1100-012499-0041",
+                "id": "1-1100-012499-0531",
                 "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -1756,6 +1591,82 @@
         "img_url_sec": "https://www.na-kd.com/globalassets/2-pack-tanga-thong-1100-012499-0047-1_detail_flatlayd.jpg",
         "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-blue-1100-012499-0047",
         "id": "1-1100-012499-0047-931",
+        "kleurHex": null
+    },
+    {
+        "naam": "2-pack V-shaped string",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0119.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0121.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0037_flatlayf2.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0035_flatlayb.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0036-kopia_flatlayd.jpg?width=640"
+        ],
+        "prijs": 6.47,
+        "kleur": "Khaki Green",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-012507-5901",
+                "naam": "Veelkleurig",
+                "hex": "#151417",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg?ref=F4A89EDC8A",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901"
+            },
+            {
+                "id": "1-1100-012507-0038",
+                "naam": "Marineblauw",
+                "hex": "#2f3144",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0038_0113.jpg?ref=B333B0E191",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-dark-blue-1100-012507-0038"
+            },
+            {
+                "id": "1-1100-012507-0004",
+                "naam": "Veelkleurig",
+                "hex": "#f7f3f2",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0004_0019_flatlayf.jpg?ref=B7485F8045",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-1100-012507-0004"
+            },
+            {
+                "id": "1-1100-012507-0047",
+                "naam": "Veelkleurig",
+                "hex": "#becbd7",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape-thong-1100-012507-0047_0070.jpg?ref=24D3C45768",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-light-blue-1100-012507-0047"
+            },
+            {
+                "id": "1-1100-012507-0041",
+                "naam": "Veelkleurig",
+                "hex": "#fafaf9",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0041_0019.jpg?ref=29EA818DC7",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-blackwhite-1100-012507-0041"
+            },
+            {
+                "id": "1-1100-012507-5327",
+                "naam": "Rood",
+                "hex": "#dc3152",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape-thong-1100-012507-5327_0027.jpg?ref=9B74702B9B",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-red-combo-1100-012507-5327"
+            },
+            {
+                "id": "1-1100-012507-0002",
+                "naam": "Veelkleurig",
+                "hex": "#f7f6f4",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-012507-0002_0011_flatlayf.jpg?ref=1BE3FB3199",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-black-1100-012507-0002"
+            },
+            {
+                "id": "1-1100-012507-0483",
+                "naam": "Veelkleurig",
+                "hex": "#282527",
+                "img_url": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-0483_0019.jpg?ref=1D16DC397A",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-blackred-1100-012507-0483"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_v.shape_thong_1100-012507-5901_0120.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2pack_vshape_thong_1100-012507-5901_0036-kopia_flatlayd.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shaped-string-khaki-green-1100-012507-5901",
+        "id": "1-1100-012507-5901-931",
         "kleurHex": null
     },
     {
@@ -1829,11 +1740,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0531",
+                "id": "1-1100-012499-0041",
                 "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
             },
             {
                 "id": "1-1100-012499-0048",
@@ -1843,11 +1754,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
             },
             {
-                "id": "1-1100-012499-0041",
+                "id": "1-1100-012499-0531",
                 "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -1896,13 +1807,6 @@
                 "hex": "#17302f",
                 "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-011804-0502_0061.jpg?ref=1AC7249E39",
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-deep-green-1100-011804-0502"
-            },
-            {
-                "id": "1-1100-011804-0273",
-                "naam": "Veelkleurig",
-                "hex": "#23253e",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-011804-0273_0103_flatlayd.jpg?ref=FAEEF0C67A",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-navyblack-1100-011804-0273"
             }
         ],
         "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-011804-0502_0061.jpg",
@@ -1973,47 +1877,6 @@
         "kleurHex": null
     },
     {
-        "naam": "2-pack V-vorm String",
-        "imageUrls": [
-            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0002_flatlayf.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0001_flatlayb.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0002_flatlayd.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0011.jpg?width=640",
-            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0010.jpg?width=640"
-        ],
-        "prijs": 9.06,
-        "kleur": "Black",
-        "kleurFamilies": [
-            {
-                "id": "1-1100-013476-0002",
-                "naam": "Zwart",
-                "hex": "#19181d",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg?ref=C73A46B089",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-zwart-1100-013476-0002"
-            },
-            {
-                "id": "1-1100-013476-0226",
-                "naam": "Bruin",
-                "hex": "#a5867e",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0024_studio_1.jpg?ref=A6F4C7EF07",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-nougat-1100-013476-0226"
-            },
-            {
-                "id": "1-1100-013476-0119",
-                "naam": "Light Taupe",
-                "hex": "#7e787a",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_taupe_thong_1100-013476-0119_0025.jpg?ref=BFA6DC1AA5",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-taupe-1100-013476-0119"
-            }
-        ],
-        "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg",
-        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0010.jpg",
-        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-zwart-1100-013476-0002",
-        "id": "1-1100-013476-0002-931",
-        "kleurHex": null
-    },
-    {
         "naam": "2-pack tanga's",
         "imageUrls": [
             "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0002_0002_flatlayf.jpg?width=640",
@@ -2077,11 +1940,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
             },
             {
-                "id": "1-1100-012499-0531",
+                "id": "1-1100-012499-0041",
                 "naam": "Veelkleurig",
-                "hex": "#fbf8f6",
-                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
             },
             {
                 "id": "1-1100-012499-0048",
@@ -2091,11 +1954,11 @@
                 "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
             },
             {
-                "id": "1-1100-012499-0041",
+                "id": "1-1100-012499-0531",
                 "naam": "Veelkleurig",
-                "hex": "#ffffff",
-                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
-                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
             },
             {
                 "id": "1-1100-012499-1130",
@@ -2130,6 +1993,248 @@
         "img_url_sec": "https://www.na-kd.com/globalassets/nakd_1100-012499-0002.jpg",
         "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-black-1100-012499-0002",
         "id": "1-1100-012499-0002-931",
+        "kleurHex": null
+    },
+    {
+        "naam": "2-pack V-vorm String",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0002_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0001_flatlayb.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0002_0002_flatlayd.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0011.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0010.jpg?width=640"
+        ],
+        "prijs": 9.06,
+        "kleur": "Black",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-013476-0002",
+                "naam": "Zwart",
+                "hex": "#19181d",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg?ref=C73A46B089",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-zwart-1100-013476-0002"
+            },
+            {
+                "id": "1-1100-013476-0226",
+                "naam": "Bruin",
+                "hex": "#a5867e",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0024_studio_1.jpg?ref=A6F4C7EF07",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-nougat-1100-013476-0226"
+            },
+            {
+                "id": "1-1100-013476-0119",
+                "naam": "Light Taupe",
+                "hex": "#7e787a",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_taupe_thong_1100-013476-0119_0025.jpg?ref=BFA6DC1AA5",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-taupe-1100-013476-0119"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0010.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-zwart-1100-013476-0002",
+        "id": "1-1100-013476-0002-931",
+        "kleurHex": null
+    },
+    {
+        "naam": "V-vormig kanten slipje",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0048_42_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0048_12_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0048_22_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0025_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0026_flatlayb.jpg?width=640",
+            "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0025_detail_flatlayd.jpg?width=640",
+            "https://www.na-kd.com/globalassets/satin_detail_wire_bra_1013-001228-0347_1_flatlayf.jpg?width=640"
+        ],
+        "prijs": 9.06,
+        "kleur": "Dark Purple",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-010563-0347",
+                "naam": "Donkerpaars",
+                "hex": "#654551",
+                "img_url": "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0048_42_1.jpg?ref=500F7088BE",
+                "url": "https://www.na-kd.com/nl/zoek-producten/v-vormig-kanten-slipje-dark-purple-1100-010563-0347"
+            },
+            {
+                "id": "1-1100-010563-1334",
+                "naam": "Bruin",
+                "hex": "#36292c",
+                "img_url": "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-1334_0047.jpg?ref=644A75B8D4",
+                "url": "https://www.na-kd.com/nl/zoek-producten/v-vormig-kanten-slipje-chocolate-brown-1100-010563-1334"
+            },
+            {
+                "id": "1-1100-010563-0002",
+                "naam": "Zwart",
+                "hex": "#212023",
+                "img_url": "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0002_1257.jpg?ref=877A62A573",
+                "url": "https://www.na-kd.com/nl/zoek-producten/v-vormig-kanten-slipje-black-1100-010563-0002"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/v-shaped_lace_string_1100-010563-0347_0048_42_1.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/satin_detail_wire_bra_1013-001228-0347_1_flatlayf.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/v-vormig-kanten-slipje-dark-purple-1100-010563-0347",
+        "id": "1-1100-010563-0347-931",
+        "kleurHex": null
+    },
+    {
+        "naam": "2-pack tanga's",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0002.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0006.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0004.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0001_0017_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0001_0018_flatlayb.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0001_0017_flatlayd.jpg?width=640"
+        ],
+        "prijs": 9.06,
+        "kleur": "White",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-012499-0001",
+                "naam": "Wit",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0002.jpg?ref=52DD4C43FE",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-white-1100-012499-0001"
+            },
+            {
+                "id": "1-1100-012499-0002",
+                "naam": "Zwart",
+                "hex": "#212025",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0002_0002_flatlayf.jpg?ref=75277D9C77",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-black-1100-012499-0002"
+            },
+            {
+                "id": "1-1100-012499-0004",
+                "naam": "Veelkleurig",
+                "hex": "#cd3255",
+                "img_url": "https://www.na-kd.com/globalassets/2pack_tanga_thong_1100-012499-0004_0004-2_flatlayf.jpg?ref=F210A50D4E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-veelkleurig-1100-012499-0004"
+            },
+            {
+                "id": "1-1100-012499-0039",
+                "naam": "Donkerrood",
+                "hex": "#6c4149",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0039_0055.jpg?ref=FDE5363EEF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-red-1100-012499-0039"
+            },
+            {
+                "id": "1-1100-012499-0226",
+                "naam": "Bruin",
+                "hex": "#997773",
+                "img_url": "https://www.na-kd.com/globalassets/2-pacl_tanga_thong_1100-012499-0226_0016_1.jpg?ref=5D908E30CE",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-nougat-1100-012499-0226"
+            },
+            {
+                "id": "1-1100-012499-0765",
+                "naam": "Donkerbruin",
+                "hex": "#4d3739",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0765_0046_studio.jpg?ref=8E66330B87",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-dark-brown-1100-012499-0765"
+            },
+            {
+                "id": "1-1100-012499-0614",
+                "naam": "Roze",
+                "hex": "#c3767e",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0614_0025.jpg?ref=2000791D36",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-rose-brown-1100-012499-0614"
+            },
+            {
+                "id": "1-1100-012499-0041",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0041_0010_flatlayf.jpg?ref=D1246BFD5E",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-blackwhite-1100-012499-0041"
+            },
+            {
+                "id": "1-1100-012499-0048",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong__1100-012499-0048_1.jpg?ref=495D6FAA30",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-pink-1100-012499-0048"
+            },
+            {
+                "id": "1-1100-012499-0531",
+                "naam": "Veelkleurig",
+                "hex": "#fbf8f6",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0531-929_0023.jpg?ref=9F06D034AF",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tanga-thong-redwhite-1100-012499-0531"
+            },
+            {
+                "id": "1-1100-012499-1130",
+                "naam": "Groen",
+                "hex": "#d1d5a2",
+                "img_url": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-1130_0010_flatlayf.jpg?ref=83E595DE4F",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-green-1100-012499-1130"
+            },
+            {
+                "id": "1-1100-012499-0230",
+                "naam": "Veelkleurig",
+                "hex": "#732f45",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0230_0015_flatlayf.jpg?ref=8050167D0C",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-wine-red-1100-012499-0230"
+            },
+            {
+                "id": "1-1100-012499-0047",
+                "naam": "Veelkleurig",
+                "hex": "#9cb2cd",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0047_0079.jpg?ref=44781DA7FC",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-blue-1100-012499-0047"
+            },
+            {
+                "id": "1-1100-012499-0404",
+                "naam": "Veelkleurig",
+                "hex": "#ffffff",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong-1100-012499-0404_0016.jpg?ref=F442A0CD28",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-light-yellow-1100-012499-0404"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_tanga_thong_1100-012499-0001_0002.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2_pack_tanga_thong_1100-012499-0001_0017_flatlayd.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-tangas-white-1100-012499-0001",
+        "id": "1-1100-012499-0001-931",
+        "kleurHex": null
+    },
+    {
+        "naam": "2-pack V-vorm String",
+        "imageUrls": [
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0024_studio_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0022_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0019_1.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-013476-0226_0016_flatlayf.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-013476-0226_0015_flatlayf2.jpg?width=640",
+            "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-013476-0226_0015-kopia_flatlayd.jpg?width=640"
+        ],
+        "prijs": 9.06,
+        "kleur": "Nougat",
+        "kleurFamilies": [
+            {
+                "id": "1-1100-013476-0226",
+                "naam": "Bruin",
+                "hex": "#a5867e",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0024_studio_1.jpg?ref=A6F4C7EF07",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-nougat-1100-013476-0226"
+            },
+            {
+                "id": "1-1100-013476-0002",
+                "naam": "Zwart",
+                "hex": "#19181d",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v_shape_thong_1100-013476-0002_0009.jpg?ref=C73A46B089",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-zwart-1100-013476-0002"
+            },
+            {
+                "id": "1-1100-013476-0119",
+                "naam": "Light Taupe",
+                "hex": "#7e787a",
+                "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_taupe_thong_1100-013476-0119_0025.jpg?ref=BFA6DC1AA5",
+                "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-taupe-1100-013476-0119"
+            }
+        ],
+        "img_url": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong_1100-013476-0226_0024_studio_1.jpg",
+        "img_url_sec": "https://www.na-kd.com/globalassets/2-pack_v-shape_thong-1100-013476-0226_0015-kopia_flatlayd.jpg",
+        "url": "https://www.na-kd.com/nl/zoek-producten/2-pack-v-shape-thong-nougat-1100-013476-0226",
+        "id": "1-1100-013476-0226-931",
         "kleurHex": null
     }
 ]
